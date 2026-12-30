@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Europe Hiring Data is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://marginnotes.me/
+Europe Hiring Data is a job-market data service run by Jesse Saarinen, a one-person operator in Finland, at hiring.marginnotes.me (the same person runs the Margin Notes Ghost hosting service). It collects open roles from the public applicant-tracking career boards of European employers (Greenhouse, Lever, Ashby, Personio, Recruitee, Teamtailor, Workable, SmartRecruiters, Workday) and refreshes them daily. You can use it through a public site that ranks who is hiring by country, a daily CSV/JSON Lines jobs feed with a free trial key and a paid 30-day pass, an Apify actor, and a read-only remote MCP server (Streamable HTTP) for searching jobs and hiring companies.
+
+**Areas:** Company · Jobs · Hiring · Recruiting · Labor Market Data · Europe · Data Feeds · MCP
+
+## Europe Hiring Data on APIs.io
+
+Everything profiled for Europe Hiring Data is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/marginnotes-me/](https://apis.io/providers/marginnotes-me/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Europe Hiring Data Feed API](https://apis.io/apis/marginnotes-me/europe-hiring-data-feed-api/) — Daily Europe jobs data feed. The provider's feed page documents GET requests with an Authorization Bearer key (a free 14-day trial key or a paid 30-day…
+- [Europe Hiring Data MCP Server](https://apis.io/apis/marginnotes-me/europe-hiring-mcp/) — Read-only remote MCP server (Streamable HTTP, no signup) for searching open roles and hiring companies in Europe; documented tools search_jobs,…
+- [Europe Hiring Data API](https://apis.io/apis/marginnotes-me/marginnotes-me-api/) — Europe Hiring Data API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetBusinessDaysResponse](https://apis.io/schemas/marginnotes-me/marginnotes-me-get-business-days-response/)
+- [GetHolidaysHolidayidResponse](https://apis.io/schemas/marginnotes-me/marginnotes-me-get-holidays-holidayid-response/)
+- [GetViitenumeroGenerateResponse](https://apis.io/schemas/marginnotes-me/marginnotes-me-get-viitenumero-generate-response/)
+- [GetViitenumeroResponse](https://apis.io/schemas/marginnotes-me/marginnotes-me-get-viitenumero-response/)
+- [GetYtunnusResponse](https://apis.io/schemas/marginnotes-me/marginnotes-me-get-ytunnus-response/)
+- [PostBulkResponse](https://apis.io/schemas/marginnotes-me/marginnotes-me-post-bulk-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Marginnotes Me Context](https://apis.io/jsonld/marginnotes-me/marginnotes-me-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Europe Hiring Data API Rules](https://apis.io/rules/marginnotes-me/marginnotes-me-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Europe Hiring Data Authentication](https://apis.io/security/marginnotes-me/marginnotes-me-authentication/)
+- [Europe Hiring Data Domain Security](https://apis.io/security/marginnotes-me/marginnotes-me-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Europe Hiring Data Plans Pricing](https://apis.io/plans/marginnotes-me/marginnotes-me-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Europe Hiring Data Rate Limits](https://apis.io/rate-limits/marginnotes-me/marginnotes-me-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://hiring.marginnotes.me/)
+- [Documentation](https://github.com/wiks-sq/europe-hiring-mcp)
+- [Pricing](https://hiring.marginnotes.me/feed/)
+- [GitHub](https://github.com/wiks-sq)
+
+## API Evangelist rating
+
+**Kin Score 44.7** — developing · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 70.0 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 37.6 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 23.8 |
+
+**Agent readiness 24.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 11.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/marginnotes-me/](https://apis.io/providers/marginnotes-me/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Europe Hiring Data: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/marginnotes-me/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
